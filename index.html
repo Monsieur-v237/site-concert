@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stimme Afrikas - Danke!</title>
-    <meta name="description" content="Page de remerciement du concert Stimme Afrikas. Découvrez notre histoire, contactez-nous et soutenez-nous.">
+    <meta name="description" content="Page de remerciement et programme du concert Stimme Afrikas.">
     
     <style>
         /* Reset et base */
@@ -15,9 +15,10 @@
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: #f4f6f8;
-            color: #333;
+            font-family: "Georgia", "Times New Roman", serif; /* Police plus classique pour coller à l'image */
+            background-color: #0f0f0f; /* Fond très sombre presque noir */
+            background-image: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
+            color: #e0e0e0;
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -28,10 +29,12 @@
 
         /* Conteneur principal */
         .card {
-            background: #ffffff;
-            padding: 40px 30px;
-            border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            background: #111111;
+            padding: 50px 30px;
+            border: 1px solid #333;
+            border-top: 4px solid #c5a059; /* Touche dorée en haut */
+            border-radius: 8px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.8);
             text-align: center;
             max-width: 700px;
             width: 100%;
@@ -48,11 +51,14 @@
 
         /* Titre principal (Allemand) */
         h1 {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             font-size: 1.8rem;
             line-height: 1.3;
-            margin-bottom: 1.5rem;
-            font-weight: 800;
-            color: #111;
+            margin-bottom: 2rem;
+            font-weight: 300;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
         }
 
         /* Styles généraux des boutons */
@@ -64,32 +70,75 @@
             font-weight: 600;
             font-size: 1rem;
             padding: 14px 24px;
-            border-radius: 50px;
+            border-radius: 2px; /* Coins moins arrondis pour faire plus chic */
             width: 100%;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-            color: white;
-            border: none;
+            transition: all 0.3s ease;
             cursor: pointer;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            letter-spacing: 1px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
         }
 
         .btn:hover, .btn:focus {
-            transform: translateY(-3px);
-            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(197, 160, 89, 0.2);
         }
 
         /* Zone du bouton principal (Haut) */
         .primary-action {
-            margin-bottom: 30px;
+            margin-bottom: 40px;
             display: flex;
             justify-content: center;
         }
 
         .btn-contact {
-            background-color: #2d8a6e; /* Vert "Stimme Afrikas" mis en avant */
-            font-size: 1.1rem; /* Un peu plus grand */
-            padding: 16px 32px;
-            max-width: 100%;
+            background-color: transparent;
+            border: 2px solid #c5a059; /* Bordure dorée */
+            color: #c5a059;
+        }
+
+        .btn-contact:hover {
+            background-color: #c5a059;
+            color: #000;
+        }
+
+        /* SECTION PROGRAMME */
+        .programme-section {
+            text-align: center;
+            padding: 20px 0;
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+            margin: 20px 0;
+        }
+
+        .programme-title {
+            font-size: 2.5rem;
+            color: #c5a059; /* La couleur OR */
+            margin-bottom: 40px;
+            font-weight: normal;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-family: "Times New Roman", serif;
+        }
+
+        .prog-item {
+            margin-bottom: 35px;
+        }
+
+        .prog-item h3 {
+            font-size: 1.1rem;
+            color: #e6c885; /* Or plus clair */
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            font-weight: normal;
+            letter-spacing: 1px;
+        }
+
+        .prog-item p {
+            font-size: 0.95rem;
+            color: #bbb; /* Gris clair pour le texte descriptif */
+            font-style: italic;
+            max-width: 90%;
+            margin: 0 auto;
         }
 
         /* Zone des boutons secondaires (Bas) */
@@ -100,48 +149,19 @@
             justify-content: center;
             align-items: center;
             margin-top: 40px;
-            padding-top: 30px;
-            border-top: 1px solid #eee; /* Séparation visuelle */
         }
 
         /* Couleurs boutons secondaires */
-        .btn-website {
-            background-color: #343a40; /* Gris foncé neutre */
+        .btn-website, .btn-insta, .btn-coffee {
+            background-color: #222;
+            color: #fff;
+            border: 1px solid #444;
+            font-size: 0.9rem;
         }
 
-        .btn-insta {
-            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-        }
-
-        .btn-coffee {
-            background-color: #0070BA; /* Bleu PayPal */
-        }
-
-        /* Section Texte (About) */
-        .about-section {
-            text-align: left;
-            padding: 0 10px;
-        }
-
-        .about-section h2 {
-            font-size: 1.5rem;
-            margin-bottom: 15px;
-            color: #2d8a6e;
-            text-align: center; /* Titre centré */
-        }
-
-        .about-section h3 {
-            font-size: 1.2rem;
-            margin-top: 25px;
-            margin-bottom: 10px;
-            color: #444;
-        }
-
-        .about-section p {
-            margin-bottom: 15px;
-            color: #555;
-            font-size: 0.95rem;
-            text-align: justify;
+        .btn-website:hover, .btn-insta:hover, .btn-coffee:hover {
+            background-color: #333;
+            border-color: #c5a059;
         }
 
         /* Media Queries pour Desktop */
@@ -150,21 +170,17 @@
             
             .btn-contact { width: auto; min-width: 250px; }
 
-            /* Grille pour les boutons du bas */
             .secondary-actions { 
                 flex-direction: row; 
                 flex-wrap: wrap; 
-                justify-content: center; /* Centrés */
             }
             
             .secondary-actions .btn { 
                 width: auto; 
-                min-width: 200px; /* Taille uniforme */
-                flex: 1; /* S'étirent équitablement */
+                min-width: 180px;
+                flex: 1;
                 max-width: 30%;
             }
-
-            .about-section { padding: 0 20px; }
         }
     </style>
 </head>
@@ -180,52 +196,60 @@
                class="btn btn-contact" 
                target="_blank" 
                rel="noopener noreferrer"
-               aria-label="Contact us or join our choir">
-                Contact or Join Us
+               aria-label="Contact us">
+               CONTACT
             </a>
         </div>
 
-        <section class="about-section" lang="en">
-            <h2>About Stimme Afrikas</h2>
-            <p>
-                Stimme Afrikas Choir, based in Giessen, Germany, brings African culture, unity, and spirituality to life through music and dance.
-            </p>
-            <p>
-                Founded in 1997 by Narcisse Ngale, our choir began with a vision to recreate the vibrant worship experience of Africa. Since our first performance in Giessen in 1998, we've grown to include members from diverse backgrounds who share a love of African music and community.
-            </p>
+        <section class="programme-section">
+            <h2 class="programme-title">PROGRAMME</h2>
 
-            <h3>Our History</h3>
-            <p>
-                The idea of Stimme Afrikas took root at a wedding in Paderborn, where Narcisse Ngale saw the potential for an African choir in Germany. In 1998, with support from the Catholic University Community (KHG), the choir officially debuted in Giessen, performing in the Bonifatiuskirche. The name "Stimme Afrikas" reflects our mission to be the "Voice of Africa" in Europe.
-            </p>
-            <p>
-                Today, with members from various cultural backgrounds, we remain rooted in African traditions while embracing spontaneity, performing without sheet music, and blending voices with drums and piano.
-            </p>
+            <div class="prog-item">
+                <h3>I. Eröffnung und Gebet</h3>
+                <p>Kurzer gemeinsamer Start in den Abend</p>
+            </div>
+
+            <div class="prog-item">
+                <h3>II. Klassische Lieder</h3>
+                <p>Schöne, ruhige Stücke aus dem klassischen Repertoire.</p>
+            </div>
+
+            <div class="prog-item">
+                <h3>III. Gospel-Songs</h3>
+                <p>Lebendige und inspirierende Gospel-Titel</p>
+            </div>
+
+            <div class="prog-item">
+                <h3>IV. Musikalisches Intermezzo & Pause</h3>
+                <p>Kleine musikalische Einlage.<br>Getränke und Snacks gibt es im Raum nebenan zu kaufen.</p>
+            </div>
+
+            <div class="prog-item">
+                <h3>V. Folklore & Animation</h3>
+                <p>Traditionnelle Lieder, fröhliche Stimmung und Abschluss des Konzerts</p>
+            </div>
         </section>
 
         <div class="secondary-actions">
             <a href="https://stimmeafrikas.com" 
                class="btn btn-website" 
                target="_blank" 
-               rel="noopener noreferrer"
-               aria-label="Visit our official website">
-               Visit Website
+               rel="noopener noreferrer">
+               Website
             </a>
 
             <a href="https://www.instagram.com/stimmeafrikas?igsh=MTZoZWpzMXc0dWhmcw==" 
                class="btn btn-insta" 
                target="_blank" 
-               rel="noopener noreferrer"
-               aria-label="Follow us on Instagram">
+               rel="noopener noreferrer">
                 Instagram
             </a>
 
             <a href="https://www.paypal.com/paypalme/stimmeafrikas" 
                class="btn btn-coffee" 
                target="_blank" 
-               rel="noopener noreferrer"
-               aria-label="Support us on PayPal">
-                Buy me a coffee
+               rel="noopener noreferrer">
+                Support Us
             </a>
         </div>
     </main>
