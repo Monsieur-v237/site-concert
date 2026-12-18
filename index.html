@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Weihnachtskonzert 2026 – Stimme Afrikas e.V.</title>
-<meta name="description" content="Das Programm zum Weihnachtskonzert von Stimme Afrikas e.V. am Samstag, 19. Dezember 2026, im Hermann-Levi-Saal in Gießen. Einlass 19:00 Uhr, Eintritt frei.">
+<meta name="description" content="Das Programm zum Weihnachtskonzert von Stimme Afrikas e.V. am Samstag, 19. Dezember 2026, im Hermann-Levi-Saal in Gießen. Beginn 19:00 Uhr, Eintritt frei.">
 <link rel="canonical" href="https://monsieur-v237.github.io/site-concert/">
 <meta name="theme-color" content="#4A0F1A">
 <meta name="color-scheme" content="dark">
@@ -20,7 +20,7 @@
 <link rel="preload" href="fonts/alegreya.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/stil.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MusicEvent","name":"Weihnachtskonzert","startDate":"2026-12-19","doorTime":"2026-12-19T19:00:00+01:00","isAccessibleForFree":true,"location":{"@type":"Place","name":"Hermann-Levi-Saal","address":{"@type":"PostalAddress","streetAddress":"Berliner Platz 1","postalCode":"35390","addressLocality":"Gießen","addressCountry":"DE"}},"performer":{"@type":"MusicGroup","name":"Stimme Afrikas e.V.","url":"https://stimmeafrikas.com"},"url":"https://monsieur-v237.github.io/site-concert/"}
+{"@context":"https://schema.org","@type":"MusicEvent","name":"Weihnachtskonzert","startDate":"2026-12-19T19:00:00+01:00","endDate":"2026-12-19T22:30:00+01:00","isAccessibleForFree":true,"location":{"@type":"Place","name":"Hermann-Levi-Saal","address":{"@type":"PostalAddress","streetAddress":"Berliner Platz 1","postalCode":"35390","addressLocality":"Gießen","addressCountry":"DE"}},"performer":{"@type":"MusicGroup","name":"Stimme Afrikas e.V.","url":"https://stimmeafrikas.com"},"url":"https://monsieur-v237.github.io/site-concert/"}
 </script>
 </head>
 <body id="oben">
@@ -41,7 +41,7 @@
     <h1 aria-label="Weihnachtskonzert" data-t-label="konzertname"><span data-t="titel1">Weihnachts-</span><span data-t="titel2">konzert</span></h1>
     <p class="verein">Stimme Afrikas e.V.</p>
     <p class="eckdaten"><strong data-t="datum">Samstag, 19. Dezember 2026</strong><br>
-      <span data-t="einlassKurz">Einlass 19:00 Uhr</span> · <span data-t="eintritt">Eintritt frei</span><br>
+      <span data-t="beginnKurz">Beginn 19:00 Uhr</span> · <span data-t="eintritt">Eintritt frei</span><br>
       Hermann-Levi-Saal, Gießen</p>
     <a class="knopf" href="#programm" data-t="cta">Zum Konzertprogramm</a>
   </div>
@@ -66,9 +66,9 @@
         <p class="willkommen" data-t="willkommen">Herzlich willkommen! Schön, dass Sie diesen Abend mit uns verbringen.</p>
       </div>
       <ol class="ablauf" role="list">
-        <li><p class="zeit" data-t="uhr">19:00 Uhr</p><h3 data-t="einlass">Einlass</h3><p data-t="einlassText">Kommen Sie in Ruhe an und suchen Sie sich einen Platz.</p></li>
-        <li><h3 data-t="gebet">Eröffnungsgebet</h3><p data-t="gebetText">Pfarrer Karl</p></li>
-        <li><h3 data-t="beginn">Konzertbeginn</h3><p data-t="beginnText">Stimme Afrikas eröffnet den Abend.</p></li>
+        <li><time datetime="19:00" data-zeit>19:00</time><div><h3 data-t="einzug">Einzug des Chores</h3></div></li>
+        <li><time datetime="19:10" data-zeit>19:10</time><div><h3 data-t="gruss1">Begrüßung durch die Vertretung des Chores</h3></div></li>
+        <li><time datetime="19:15" data-zeit>19:15</time><div><h3 data-t="gebet">Eröffnungsgebet</h3><p data-t="gebetText">Pfarrer Karl</p></div></li>
       </ol>
     </div>
   </section>
@@ -80,18 +80,18 @@
         <h2 id="h-teil1"><span class="teil-nr" data-t="teil1">Teil I</span> <span data-t="teil1Titel">Klassik &amp; Gospel</span></h2>
       </header>
       <ol class="ablauf" role="list">
-        <li><h3 data-t="klassik">Klassik</h3><p data-t="klassikText">Stücke zu Advent und Weihnachten aus dem klassischen Repertoire.</p></li>
-        <li><h3 data-t="gospel">Gospel</h3><p data-t="gospelText">Lebendige und inspirierende Gospel-Songs.</p></li>
+        <li><time datetime="19:20" data-zeit>19:20</time><div><h3 data-t="klassik">Klassik</h3><p data-t="klassikText">Von großen Adventsgesängen bis zu Weihnachtsklassikern auf Französisch, Latein, Deutsch und Englisch: die Freude des Wartens und das Staunen vor der Krippe.</p></div></li>
+        <li><time datetime="19:50" data-zeit>19:50</time><div><h3 data-t="gospel">Gospel</h3><p data-t="gospelText">Von südafrikanischen Chören bis zu Lobgesängen aus Amerika: Gebete, Inbrunst und Rhythmen, die den Saal zum Schwingen bringen.</p></div></li>
       </ol>
     </div>
   </section>
 
   <section class="pause" id="pause" aria-labelledby="h-pause">
     <div class="pause-karte">
-      <h2 id="h-pause" data-t="pause">Pause</h2>
+      <div><h2 id="h-pause" data-t="pause">Pause</h2><p class="pause-zeit"><time datetime="20:30" data-zeit>20:30</time> – <time datetime="21:00" data-zeit>21:00</time></p></div>
       <div>
-        <p class="pause-text" data-t="pauseText">Während der Pause können Sie im Nebenraum Getränke und Erfrischungen erwerben.</p>
-        <p data-t="pauseText2">Danach geht es mit Teil II weiter.</p>
+        <p class="pause-text" data-t="pauseText">In der Pause können Sie im Empfangsraum nebenan Getränke und Speisen erwerben.</p>
+        <p data-t="pauseText2">Um 21:05 Uhr geht es mit Teil II weiter.</p>
       </div>
     </div>
   </section>
@@ -106,15 +106,12 @@
           <img src="img/folklore.jpg" width="1100" height="850" loading="lazy" data-t-alt="altFolklore" alt="Sängerinnen und Sänger von Stimme Afrikas in farbigen Gewändern auf der Bühne">
         </picture>
       </header>
-      <div>
-        <p class="einleitung" data-t="folkloreText">Traditionelle Lieder und fröhliche Stimmung zum Ausklang des Abends.</p>
-        <ul class="ablauf" role="list" translate="no">
-          <li><h3>Makossa</h3></li>
-          <li><h3>Grand Nord</h3></li>
-          <li><h3>Bikutsi</h3></li>
-          <li><h3>Bensikin</h3></li>
-        </ul>
-      </div>
+      <ol class="ablauf" role="list">
+        <li><time datetime="21:05" data-zeit>21:05</time><div><h3 data-t="einzug2">Einzug des Chores zum zweiten Teil</h3></div></li>
+        <li><time datetime="21:15" data-zeit>21:15</time><div><h3 data-t="folklore">Folklore</h3><p data-t="folkloreText">Eine Reise durch Afrika: von Kenia in den Kongo, von Nigeria nach Gabun und in alle Himmelsrichtungen Kameruns, mit Liedern in den Sprachen und Rhythmen unserer Heimat.</p></div></li>
+        <li><time datetime="22:00" data-zeit>22:00</time><div><h3 data-t="animation">Beginn der Animation</h3></div></li>
+        <li><time datetime="22:30" data-zeit>22:30</time><div><h3 data-t="ende">Ende des Abends</h3></div></li>
+      </ol>
     </div>
   </section>
 
@@ -143,7 +140,7 @@
     <h2 class="rand" data-t="infos">Praktisches</h2>
     <div>
       <dl class="praktisch">
-        <div><dt data-t="datumLabel">Datum</dt><dd><span data-t="datum">Samstag, 19. Dezember 2026</span><br><span data-t="einlassKurz">Einlass 19:00 Uhr</span></dd></div>
+        <div><dt data-t="datumLabel">Datum</dt><dd><span data-t="datum">Samstag, 19. Dezember 2026</span><br><span data-t="beginnKurz">Beginn 19:00 Uhr</span></dd></div>
         <div><dt data-t="ort">Ort</dt><dd>Hermann-Levi-Saal<br>Berliner Platz 1, 35390 Gießen<br><a href="https://www.openstreetmap.org/search?query=Berliner%20Platz%201%2C%2035390%20Gie%C3%9Fen" target="_blank" rel="noopener" data-t="karte">Auf der Karte anzeigen</a></dd></div>
         <div><dt data-t="eintrittLabel">Eintritt</dt><dd><span data-t="eintrittText">Frei – über eine Spende freuen wir uns.</span><br><a href="https://www.paypal.com/paypalme/stimmeafrikas" target="_blank" rel="noopener" data-t="spenden">Spenden</a></dd></div>
         <div><dt data-t="partner">Partner</dt><dd>Stadt Gießen<br>KHG</dd></div>

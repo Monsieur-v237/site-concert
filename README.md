@@ -12,7 +12,7 @@ Site statique (HTML, CSS, JavaScript), sans framework ni étape de compilation. 
 | `sw.js` | Consultation hors connexion |
 
 ## Modification de dernière minute
-Ouvrir `js/texte.js` sur GitHub, cliquer sur le crayon, modifier le texte dans les trois langues, puis « Commit changes ». En ligne après une à deux minutes.
+Ouvrir `js/texte.js` sur GitHub, cliquer sur le crayon, modifier le texte dans les trois langues, puis « Commit changes ». Les horaires sont dans `index.html` (`<time datetime="19:20" …>19:20</time>` : changer les deux valeurs). En ligne après une à deux minutes.
 
 Après le remplacement d'une image ou d'une police, augmenter le numéro de `CACHE` dans `sw.js`.
 

@@ -11,6 +11,8 @@
     lang = neu; var t = T[lang];
     document.documentElement.lang = lang; document.title = t.seitentitel;
     $("[data-t]").forEach(function (n) { n.textContent = t[n.dataset.t]; });
+    // Uhrzeiten: 19:20, auf Französisch 19 h 20
+    $("[data-zeit]").forEach(function (n) { n.textContent = lang === "fr" ? n.dateTime.replace(":", "\u00a0h\u00a0") : n.dateTime; });
     $("[data-t-alt]").forEach(function (n) { n.alt = t[n.dataset.tAlt]; });
     $("[data-t-label]").forEach(function (n) { n.setAttribute("aria-label", t[n.dataset.tLabel]); });
     $("[data-lang]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === lang)); });

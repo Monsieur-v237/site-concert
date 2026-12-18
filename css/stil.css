@@ -65,12 +65,11 @@ h1 span + span { padding-left: .62em; font-style: italic; font-weight: 400; colo
 .auftakt h2, .fuss h2 { font-size: 34px; line-height: 1.05; font-weight: 500; }
 .willkommen { margin-top: 10px; font-style: italic; font-size: 19px; line-height: 1.4; color: var(--creme); max-width: 26em; }
 .ablauf { margin-top: 24px; border-top: 1px solid var(--linie); }
-.ablauf li { position: relative; padding: 13px 0 14px; border-bottom: 1px solid var(--linie); }
+.ablauf li { display: grid; grid-template-columns: 78px 1fr; align-items: baseline; padding: 13px 0 14px; border-bottom: 1px solid var(--linie); }
 .ablauf h3 { font-size: 22px; line-height: 1.2; font-weight: 500; }
 .ablauf h3 + p { font: 400 16.5px/1.4 var(--sans); color: var(--creme); margin-top: 2px; }
-.einleitung { margin-top: 18px; font-style: italic; font-size: 19px; line-height: 1.4; color: var(--creme); }
-.einleitung + .ablauf { margin-top: 18px; }
-.zeit { position: absolute; right: 0; top: 14px; font-size: 21px; line-height: 1.2; color: var(--gold); }
+.ablauf time { font-size: 19px; line-height: 1.2; color: var(--gold); white-space: nowrap; }
+.pause-zeit { margin-top: 4px; font-style: italic; font-size: 20px; color: var(--bordeaux); white-space: nowrap; }
 
 .stern { display: block; width: 30px; height: 30px; fill: var(--gold); color: var(--gold); }
 .teil { padding-top: 22px; }
@@ -139,7 +138,8 @@ h1 span + span { padding-left: .62em; font-style: italic; font-weight: 400; colo
   .umschlag .titelbild { position: relative; }
   .satz { display: grid; grid-template-columns: 300px minmax(0, 1fr); column-gap: 72px; }
   .bogen { padding-top: 68px; padding-bottom: 60px; }
-  .ablauf, .einleitung { margin-top: 6px; }
+  .ablauf { margin-top: 6px; }
+  .ablauf li { grid-template-columns: 104px 1fr; }
   .teil-kopf { align-self: start; }
   .teil-kopf h2 { font-size: 52px; }
   .teil-zwei picture img { width: 300px; }
@@ -159,14 +159,14 @@ h1 span + span { padding-left: .62em; font-style: italic; font-weight: 400; colo
   .umschlag { display: block; min-height: 0; }
   .titelei, .bogen, .pause { padding: 0; }
   .satz, .pause-karte { display: block; max-width: none; margin: 0; }
-  h1 { font-size: 38pt; }
-  h1 span + span, .teil-nr, .zeit, .eckdaten, .eckdaten strong, .willkommen, .einleitung, .ablauf h3 + p, .pause h2, .gruss, .praktisch dt { color: #4a0f1a !important; }
+  h1 { font-size: 32pt; }
+  h1 span + span, .teil-nr, .ablauf time, .pause-zeit, .eckdaten, .eckdaten strong, .willkommen, .ablauf h3 + p, .pause h2, .gruss, .praktisch dt { color: #4a0f1a !important; }
   .eckdaten { font-size: 11pt; margin-top: 4pt; }
-  .auftakt { margin-top: 16pt; } .auftakt h2 { display: none; } .willkommen { font-size: 12.5pt; margin: 0; }
-  .ablauf, .einleitung + .ablauf { margin-top: 8pt; border-color: #cbb; } .ablauf li { padding: 4pt 0; border-color: #cbb; } .ablauf h3 { font-size: 14pt; } .ablauf h3 + p { font-size: 10.5pt; } .zeit { top: 4pt; font-size: 14pt; }
-  .teil-zwei .ablauf { display: flex; gap: 24pt; } .teil-zwei .ablauf li { border: 0; }
-  .teil { margin-top: 13pt; } .teil-kopf h2 { font-size: 22pt; margin: 0; } .teil-nr { display: inline; font-size: 15pt; } .einleitung { font-size: 12pt; margin-top: 4pt; }
-  .pause-karte { padding: 9pt 14pt; outline: 1px solid #4a0f1a; outline-offset: 0; margin-top: 13pt; } .pause h2 { font-size: 18pt; } .pause-text { font-size: 12.5pt; margin: 2pt 0 0; max-width: none; } .pause-text + p { display: none; }
-  .abschluss { margin-top: 13pt; } .dank h2 { font-size: 18pt; } .dank > p { font-size: 11.5pt; margin-top: 4pt; max-width: none; }
-  .fuss { display: none; }
+  .auftakt { margin-top: 9pt; } .auftakt h2 { display: none; } .willkommen { font-size: 12pt; margin: 0; max-width: none; }
+  .ablauf { margin-top: 8pt; border-color: #cbb; } .ablauf li { padding: 2.5pt 0; border-color: #cbb; } .ablauf h3 { font-size: 14pt; } .ablauf h3 + p { font-size: 10.5pt; } .ablauf time { font-size: 19px; line-height: 1.2; color: var(--gold); white-space: nowrap; }
+.pause-zeit { margin-top: 4px; font-style: italic; font-size: 20px; color: var(--bordeaux); white-space: nowrap; }
+  .teil { margin-top: 9pt; } .teil-kopf h2 { font-size: 22pt; margin: 0; } .teil-nr { display: inline; font-size: 15pt; }
+  .pause-karte { padding: 6pt 14pt; outline: 1px solid #4a0f1a; outline-offset: 0; margin-top: 9pt; } .pause h2 { font-size: 18pt; } .pause-text { font-size: 12.5pt; margin: 2pt 0 0; max-width: none; } .pause-text + p { display: none; }
+  .abschluss { margin-top: 9pt; } .dank h2 { font-size: 18pt; } .dank > p { font-size: 11.5pt; margin-top: 4pt; max-width: none; }
+  .fuss, .abschluss .rand { display: none; }
 }
