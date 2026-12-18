@@ -1,7 +1,7 @@
 /* Hält das Programm nach dem ersten Laden auch bei schlechtem Empfang verfügbar.
    Immer zuerst das Netz (Änderungen erscheinen sofort), nach 2,5 s die Kopie. */
-var CACHE = "weihnachtskonzert-2026-2";
-var DATEIEN = ["./", "css/stil.css", "js/texte.js", "js/programm.js", "js/app.js",
+var CACHE = "weihnachtskonzert-2026-3";
+var DATEIEN = ["./", "css/stil.css", "js/texte.js", "js/app.js",
   "fonts/alegreya.woff2", "fonts/alegreya-italic.woff2", "fonts/alegreya-sans-400.woff2", "fonts/alegreya-sans-700.woff2",
   "img/logo.png", "img/tanne.svg", "img/papier.png", "img/chor-720.webp", "img/folklore-720.webp"];
 

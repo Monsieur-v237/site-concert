@@ -52,10 +52,10 @@
 </header>
 
 <nav class="leiste" aria-label="Teile des Konzerts" data-t-label="navLabel">
-  <a href="#klassik" data-t="navKlassik">Klassik</a>
-  <a href="#gospel" data-t="navGospel">Gospel</a>
-  <a href="#pause" data-t="navPause">Pause</a>
-  <a href="#folklore" data-t="navFolklore">Folklore</a>
+  <a href="#teil-1" data-t="teil1">Teil I</a>
+  <a href="#pause" data-t="pause">Pause</a>
+  <a href="#folklore" data-t="teil2">Teil II</a>
+  <a href="#abschluss" data-t="navAbschluss">Abschluss</a>
 </nav>
 
 <main>
@@ -78,9 +78,11 @@
       <header class="rand teil-kopf">
         <svg class="stern" aria-hidden="true"><use href="#stern"/></svg>
         <h2 id="h-teil1"><span class="teil-nr" data-t="teil1">Teil I</span> <span data-t="teil1Titel">Klassik &amp; Gospel</span></h2>
-        <p class="hinweis" data-t="hinweis">Tippen Sie auf einen Titel, um mehr über das Lied zu erfahren.</p>
       </header>
-      <div id="teil1-lieder"></div>
+      <ol class="ablauf" role="list">
+        <li><h3 data-t="klassik">Klassik</h3><p data-t="klassikText">Stücke zu Advent und Weihnachten aus dem klassischen Repertoire.</p></li>
+        <li><h3 data-t="gospel">Gospel</h3><p data-t="gospelText">Lebendige und inspirierende Gospel-Songs.</p></li>
+      </ol>
     </div>
   </section>
 
@@ -104,7 +106,15 @@
           <img src="img/folklore.jpg" width="1100" height="850" loading="lazy" data-t-alt="altFolklore" alt="Sängerinnen und Sänger von Stimme Afrikas in farbigen Gewändern auf der Bühne">
         </picture>
       </header>
-      <div id="teil2-lieder"></div>
+      <div>
+        <p class="einleitung" data-t="folkloreText">Traditionelle Lieder und fröhliche Stimmung zum Ausklang des Abends.</p>
+        <ul class="ablauf" role="list" translate="no">
+          <li><h3>Makossa</h3></li>
+          <li><h3>Grand Nord</h3></li>
+          <li><h3>Bikutsi</h3></li>
+          <li><h3>Bensikin</h3></li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -157,9 +167,7 @@
   </div>
 </footer>
 
-<noscript><p class="ohne-js">Bitte aktivieren Sie JavaScript, um die Liedfolge zu sehen. · Please enable JavaScript to see the list of songs. · Veuillez activer JavaScript pour voir la liste des chants.</p></noscript>
 <script src="js/texte.js"></script>
-<script src="js/programm.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>
