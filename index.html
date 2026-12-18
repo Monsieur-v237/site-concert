@@ -1,267 +1,165 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stimme Afrikas - Danke!</title>
-    <meta name="description" content="Page de remerciement et programme du concert Stimme Afrikas.">
-    
-    <style>
-        /* Reset et base */
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: "Georgia", "Times New Roman", serif; /* Police plus classique pour coller à l'image */
-            background-color: #0f0f0f; /* Fond très sombre presque noir */
-            background-image: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
-            color: #e0e0e0;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: flex-start;
-            padding: 40px 20px;
-            line-height: 1.6;
-        }
-
-        /* Conteneur principal */
-        .card {
-            background: #111111;
-            padding: 50px 30px;
-            border: 1px solid #333;
-            border-top: 4px solid #c5a059; /* Touche dorée en haut */
-            border-radius: 8px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.8);
-            text-align: center;
-            max-width: 700px;
-            width: 100%;
-            margin: auto;
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-        }
-
-        .card.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Titre principal (Allemand) */
-        h1 {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            font-size: 1.8rem;
-            line-height: 1.3;
-            margin-bottom: 2rem;
-            font-weight: 300;
-            color: #ffffff;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-
-        /* Styles généraux des boutons */
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 1rem;
-            padding: 14px 24px;
-            border-radius: 2px; /* Coins moins arrondis pour faire plus chic */
-            width: 100%;
-            transition: all 0.3s ease;
-            cursor: pointer;
-            letter-spacing: 1px;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-        }
-
-        .btn:hover, .btn:focus {
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(197, 160, 89, 0.2);
-        }
-
-        /* Zone du bouton principal (Haut) */
-        .primary-action {
-            margin-bottom: 40px;
-            display: flex;
-            justify-content: center;
-        }
-
-        .btn-contact {
-            background-color: transparent;
-            border: 2px solid #c5a059; /* Bordure dorée */
-            color: #c5a059;
-        }
-
-        .btn-contact:hover {
-            background-color: #c5a059;
-            color: #000;
-        }
-
-        /* SECTION PROGRAMME */
-        .programme-section {
-            text-align: center;
-            padding: 20px 0;
-            border-top: 1px solid #333;
-            border-bottom: 1px solid #333;
-            margin: 20px 0;
-        }
-
-        .programme-title {
-            font-size: 2.5rem;
-            color: #c5a059; /* La couleur OR */
-            margin-bottom: 40px;
-            font-weight: normal;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            font-family: "Times New Roman", serif;
-        }
-
-        .prog-item {
-            margin-bottom: 35px;
-        }
-
-        .prog-item h3 {
-            font-size: 1.1rem;
-            color: #e6c885; /* Or plus clair */
-            text-transform: uppercase;
-            margin-bottom: 8px;
-            font-weight: normal;
-            letter-spacing: 1px;
-        }
-
-        .prog-item p {
-            font-size: 0.95rem;
-            color: #bbb; /* Gris clair pour le texte descriptif */
-            font-style: italic;
-            max-width: 90%;
-            margin: 0 auto;
-        }
-
-        /* Zone des boutons secondaires (Bas) */
-        .secondary-actions {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            justify-content: center;
-            align-items: center;
-            margin-top: 40px;
-        }
-
-        /* Couleurs boutons secondaires */
-        .btn-website, .btn-insta, .btn-coffee {
-            background-color: #222;
-            color: #fff;
-            border: 1px solid #444;
-            font-size: 0.9rem;
-        }
-
-        .btn-website:hover, .btn-insta:hover, .btn-coffee:hover {
-            background-color: #333;
-            border-color: #c5a059;
-        }
-
-        /* Media Queries pour Desktop */
-        @media (min-width: 650px) {
-            h1 { font-size: 2.2rem; }
-            
-            .btn-contact { width: auto; min-width: 250px; }
-
-            .secondary-actions { 
-                flex-direction: row; 
-                flex-wrap: wrap; 
-            }
-            
-            .secondary-actions .btn { 
-                width: auto; 
-                min-width: 180px;
-                flex: 1;
-                max-width: 30%;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Weihnachtskonzert 2026 – Stimme Afrikas e.V.</title>
+<meta name="description" content="Das Programm zum Weihnachtskonzert von Stimme Afrikas e.V. am Samstag, 19. Dezember 2026, im Hermann-Levi-Saal in Gießen. Einlass 19:00 Uhr, Eintritt frei.">
+<link rel="canonical" href="https://monsieur-v237.github.io/site-concert/">
+<meta name="theme-color" content="#4A0F1A">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Weihnachtskonzert – Stimme Afrikas e.V.">
+<meta property="og:description" content="Das Konzertprogramm · Samstag, 19. Dezember 2026 · Hermann-Levi-Saal, Gießen">
+<meta property="og:url" content="https://monsieur-v237.github.io/site-concert/">
+<meta property="og:image" content="https://monsieur-v237.github.io/site-concert/img/teilen.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/alegreya.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/stil.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MusicEvent","name":"Weihnachtskonzert","startDate":"2026-12-19","doorTime":"2026-12-19T19:00:00+01:00","isAccessibleForFree":true,"location":{"@type":"Place","name":"Hermann-Levi-Saal","address":{"@type":"PostalAddress","streetAddress":"Berliner Platz 1","postalCode":"35390","addressLocality":"Gießen","addressCountry":"DE"}},"performer":{"@type":"MusicGroup","name":"Stimme Afrikas e.V.","url":"https://stimmeafrikas.com"},"url":"https://monsieur-v237.github.io/site-concert/"}
+</script>
 </head>
-<body>
+<body id="oben">
+<a class="sprung" href="#programm" data-t="zumInhalt">Zum Programm springen</a>
+<svg width="0" height="0" class="weg" aria-hidden="true"><symbol id="stern" viewBox="0 0 100 100"><path d="M50 50L45.0 38.0L50.0 1.0ZM50 50L55.0 38.0L71.5 28.5ZM50 50L62.0 45.0L99.0 50.0ZM50 50L62.0 55.0L71.5 71.5ZM50 50L55.0 62.0L50.0 99.0ZM50 50L45.0 62.0L28.5 71.5ZM50 50L38.0 55.0L1.0 50.0ZM50 50L38.0 45.0L28.5 28.5Z"/><path d="M50 50L55.0 38.0L50.0 1.0ZM50 50L62.0 45.0L71.5 28.5ZM50 50L62.0 55.0L99.0 50.0ZM50 50L55.0 62.0L71.5 71.5ZM50 50L45.0 62.0L50.0 99.0ZM50 50L38.0 55.0L28.5 71.5ZM50 50L38.0 45.0L1.0 50.0ZM50 50L45.0 38.0L28.5 28.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol></svg>
 
-    <main class="card" id="mainCard">
-        <h1 lang="de">
-            Vielen Dank, dass Sie zu unserem Konzert gekommen sind!
-        </h1>
+<header class="umschlag">
+  <img class="tanne" src="img/tanne.svg" alt="" width="320" height="250">
+  <div class="kopfzeile">
+    <a class="logo" href="https://stimmeafrikas.com"><img src="img/logo.png" alt="Stimme Afrikas Gießen e.V." width="494" height="492"></a>
+    <div class="sprachen" role="group" aria-label="Sprache wählen" data-t-label="sprachwahl">
+      <button type="button" data-lang="de" aria-pressed="true" aria-label="Deutsch">DE</button>
+      <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false" aria-label="Français">FR</button>
+    </div>
+  </div>
+  <div class="titelei">
+    <h1 aria-label="Weihnachtskonzert" data-t-label="konzertname"><span data-t="titel1">Weihnachts-</span><span data-t="titel2">konzert</span></h1>
+    <p class="verein">Stimme Afrikas e.V.</p>
+    <p class="eckdaten"><strong data-t="datum">Samstag, 19. Dezember 2026</strong><br>
+      <span data-t="einlassKurz">Einlass 19:00 Uhr</span> · <span data-t="eintritt">Eintritt frei</span><br>
+      Hermann-Levi-Saal, Gießen</p>
+    <a class="knopf" href="#programm" data-t="cta">Zum Konzertprogramm</a>
+  </div>
+  <picture class="titelbild">
+    <source type="image/webp" srcset="img/chor-720.webp 720w, img/chor-1400.webp 1400w" sizes="(min-width: 900px) 60vw, 100vw">
+    <img src="img/chor.jpg" width="1400" height="648" fetchpriority="high" data-t-alt="altChor" alt="Der Chor Stimme Afrikas in festlichen traditionellen Gewändern auf der Konzertbühne">
+  </picture>
+</header>
 
-        <div class="primary-action">
-            <a href="https://stimmeafrikas.com/contact" 
-               class="btn btn-contact" 
-               target="_blank" 
-               rel="noopener noreferrer"
-               aria-label="Contact us">
-               CONTACT
-            </a>
+<nav class="leiste" aria-label="Teile des Konzerts" data-t-label="navLabel">
+  <a href="#klassik" data-t="navKlassik">Klassik</a>
+  <a href="#gospel" data-t="navGospel">Gospel</a>
+  <a href="#pause" data-t="navPause">Pause</a>
+  <a href="#folklore" data-t="navFolklore">Folklore</a>
+</nav>
+
+<main>
+  <section class="bogen auftakt" id="programm" aria-labelledby="h-programm">
+    <div class="satz">
+      <div class="rand">
+        <h2 id="h-programm" data-t="programm">Programm</h2>
+        <p class="willkommen" data-t="willkommen">Herzlich willkommen! Schön, dass Sie diesen Abend mit uns verbringen.</p>
+      </div>
+      <ol class="ablauf" role="list">
+        <li><p class="zeit" data-t="uhr">19:00 Uhr</p><h3 data-t="einlass">Einlass</h3><p data-t="einlassText">Kommen Sie in Ruhe an und suchen Sie sich einen Platz.</p></li>
+        <li><h3 data-t="gebet">Eröffnungsgebet</h3><p data-t="gebetText">Pfarrer Karl</p></li>
+        <li><h3 data-t="beginn">Konzertbeginn</h3><p data-t="beginnText">Stimme Afrikas eröffnet den Abend.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="bogen teil" id="teil-1" aria-labelledby="h-teil1">
+    <div class="satz">
+      <header class="rand teil-kopf">
+        <svg class="stern" aria-hidden="true"><use href="#stern"/></svg>
+        <h2 id="h-teil1"><span class="teil-nr" data-t="teil1">Teil I</span> <span data-t="teil1Titel">Klassik &amp; Gospel</span></h2>
+        <p class="hinweis" data-t="hinweis">Tippen Sie auf einen Titel, um mehr über das Lied zu erfahren.</p>
+      </header>
+      <div id="teil1-lieder"></div>
+    </div>
+  </section>
+
+  <section class="pause" id="pause" aria-labelledby="h-pause">
+    <div class="pause-karte">
+      <h2 id="h-pause" data-t="pause">Pause</h2>
+      <div>
+        <p class="pause-text" data-t="pauseText">Während der Pause können Sie im Nebenraum Getränke und Erfrischungen erwerben.</p>
+        <p data-t="pauseText2">Danach geht es mit Teil II weiter.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bogen teil teil-zwei" id="folklore" aria-labelledby="h-teil2">
+    <div class="satz">
+      <header class="rand teil-kopf">
+        <svg class="stern" aria-hidden="true"><use href="#stern"/></svg>
+        <h2 id="h-teil2"><span class="teil-nr" data-t="teil2">Teil II</span> <span data-t="teil2Titel">Folklore</span></h2>
+        <picture>
+          <source type="image/webp" srcset="img/folklore-720.webp 720w, img/folklore-1100.webp 1100w" sizes="(min-width: 900px) 340px, 92vw">
+          <img src="img/folklore.jpg" width="1100" height="850" loading="lazy" data-t-alt="altFolklore" alt="Sängerinnen und Sänger von Stimme Afrikas in farbigen Gewändern auf der Bühne">
+        </picture>
+      </header>
+      <div id="teil2-lieder"></div>
+    </div>
+  </section>
+
+  <section class="bogen abschluss" id="abschluss" aria-labelledby="h-danke">
+    <div class="satz">
+      <div class="rand">
+        <svg class="stern" aria-hidden="true"><use href="#stern"/></svg>
+        <p class="teil-nr" data-t="abschluss">Konzertabschluss</p>
+      </div>
+      <div class="dank">
+        <h2 id="h-danke" data-t="danke">Danke, dass Sie da waren.</h2>
+        <p data-t="dankeText">Wir danken Ihnen von Herzen für Ihr Kommen und Ihr Zuhören. Ihnen und Ihren Familien wünschen wir frohe Weihnachten und ein gesegnetes neues Jahr.</p>
+        <p class="gruss" data-t="gruss">Ihr Chor Stimme Afrikas</p>
+        <p class="taten">
+          <button type="button" class="knopf" id="teilen" data-t="teilen">Programm teilen</button>
+          <button type="button" class="textlink" id="drucken" data-t="drucken">Programm drucken</button>
+          <span id="status" role="status"></span>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="bogen fuss">
+  <div class="satz">
+    <h2 class="rand" data-t="infos">Praktisches</h2>
+    <div>
+      <dl class="praktisch">
+        <div><dt data-t="datumLabel">Datum</dt><dd><span data-t="datum">Samstag, 19. Dezember 2026</span><br><span data-t="einlassKurz">Einlass 19:00 Uhr</span></dd></div>
+        <div><dt data-t="ort">Ort</dt><dd>Hermann-Levi-Saal<br>Berliner Platz 1, 35390 Gießen<br><a href="https://www.openstreetmap.org/search?query=Berliner%20Platz%201%2C%2035390%20Gie%C3%9Fen" target="_blank" rel="noopener" data-t="karte">Auf der Karte anzeigen</a></dd></div>
+        <div><dt data-t="eintrittLabel">Eintritt</dt><dd><span data-t="eintrittText">Frei – über eine Spende freuen wir uns.</span><br><a href="https://www.paypal.com/paypalme/stimmeafrikas" target="_blank" rel="noopener" data-t="spenden">Spenden</a></dd></div>
+        <div><dt data-t="partner">Partner</dt><dd>Stadt Gießen<br>KHG</dd></div>
+      </dl>
+      <p class="links">
+        <a href="https://stimmeafrikas.com" target="_blank" rel="noopener">stimmeafrikas.com</a>
+        <a href="https://www.instagram.com/stimmeafrikas" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://stimmeafrikas.com/contact" target="_blank" rel="noopener" data-t="kontakt">Kontakt</a>
+        <a href="https://stimmeafrikas.com/impressum" target="_blank" rel="noopener" data-t="impressum">Impressum</a>
+        <a href="https://stimmeafrikas.com/datenschutz" target="_blank" rel="noopener" data-t="datenschutz">Datenschutz</a>
+      </p>
+      <div class="schluss">
+        <div class="sprachen" role="group" aria-label="Sprache wählen" data-t-label="sprachwahl">
+          <button type="button" data-lang="de" aria-pressed="true" aria-label="Deutsch">DE</button>
+          <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+          <button type="button" data-lang="fr" aria-pressed="false" aria-label="Français">FR</button>
         </div>
+        <a href="#oben" class="hoch" data-t="nachOben">Nach oben</a>
+      </div>
+    </div>
+  </div>
+</footer>
 
-        <section class="programme-section">
-            <h2 class="programme-title">PROGRAMME</h2>
-
-            <div class="prog-item">
-                <h3>I. Eröffnung und Gebet</h3>
-                <p>Kurzer gemeinsamer Start in den Abend</p>
-            </div>
-
-            <div class="prog-item">
-                <h3>II. Klassische Lieder</h3>
-                <p>Schöne, ruhige Stücke aus dem klassischen Repertoire.</p>
-            </div>
-
-            <div class="prog-item">
-                <h3>III. Gospel-Songs</h3>
-                <p>Lebendige und inspirierende Gospel-Titel</p>
-            </div>
-
-            <div class="prog-item">
-                <h3>IV. Musikalisches Intermezzo & Pause</h3>
-                <p>Kleine musikalische Einlage.<br>Getränke und Snacks gibt es im Raum nebenan zu kaufen.</p>
-            </div>
-
-            <div class="prog-item">
-                <h3>V. Folklore & Animation</h3>
-                <p>Traditionnelle Lieder, fröhliche Stimmung und Abschluss des Konzerts</p>
-            </div>
-        </section>
-
-        <div class="secondary-actions">
-            <a href="https://stimmeafrikas.com" 
-               class="btn btn-website" 
-               target="_blank" 
-               rel="noopener noreferrer">
-               Website
-            </a>
-
-            <a href="https://www.instagram.com/stimmeafrikas?igsh=MTZoZWpzMXc0dWhmcw==" 
-               class="btn btn-insta" 
-               target="_blank" 
-               rel="noopener noreferrer">
-                Instagram
-            </a>
-
-            <a href="https://www.paypal.com/paypalme/stimmeafrikas" 
-               class="btn btn-coffee" 
-               target="_blank" 
-               rel="noopener noreferrer">
-                Support Us
-            </a>
-        </div>
-    </main>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const card = document.getElementById('mainCard');
-            setTimeout(() => {
-                card.classList.add('visible');
-            }, 100);
-        });
-    </script>
-
+<noscript><p class="ohne-js">Bitte aktivieren Sie JavaScript, um die Liedfolge zu sehen. · Please enable JavaScript to see the list of songs. · Veuillez activer JavaScript pour voir la liste des chants.</p></noscript>
+<script src="js/texte.js"></script>
+<script src="js/programm.js"></script>
+<script src="js/app.js"></script>
 </body>
 </html>
